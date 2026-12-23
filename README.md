@@ -9,8 +9,8 @@ and never leave your device.
 
 ## Download
 
-**Latest: 0.1.4** — on the [Releases page](https://github.com/signingoff-dubey/NDial-Helper/releases/latest),
-as `NDialRecorder-0.1.4.apk`. GitHub shows its SHA-256 next to the file.
+**Latest: 0.1.8** — on the [Releases page](https://github.com/signingoff-dubey/NDial-Helper/releases/latest),
+as `NDialRecorder-0.1.8.apk`. GitHub shows its SHA-256 next to the file.
 
 It is a large download (about 165 MB) because the speech models for live transcription are inside
 the app rather than fetched later. Nothing is downloaded behind your back, and it works with no
@@ -88,7 +88,15 @@ have their own built-in call recording; use that instead.
 Open NDial Recorder and tap **Recordings**. Tap a recording to play it, scrub, pause, or skip ten
 seconds. Long-press, or use the buttons in the player, to share or delete it. Sharing sends a copy
 to the app you choose; until you do that, a recording exists nowhere but in this app's private
-storage. Uninstalling the app deletes every recording.
+storage.
+
+**When you uninstall the app, Android asks whether to keep its data.** Keep it, and your recordings and
+transcripts stay on the phone in this app's private storage, where no other app can read them, and are
+back when you install NDial Recorder again. Delete it, and everything is removed permanently.
+Recordings are never copied to shared storage, uploaded or backed up.
+
+Since 0.1.8, both sides of a call are mixed with a cleaner low-pass filter (less hiss from frequencies
+above the voice band), and recordings that were captured quietly are levelled when they are saved.
 
 ## Live transcription and translation
 

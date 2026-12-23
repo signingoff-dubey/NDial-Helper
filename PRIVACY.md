@@ -1,6 +1,6 @@
 # NDial Recorder — Privacy Policy
 
-Last updated: 20 September 2026
+Last updated: 23 December 2026
 Publisher: Hearthborn Studios
 
 ---
@@ -31,7 +31,8 @@ Since version 0.1.7 this app also keeps a copy of some of **NDial's own** files,
 if NDial is uninstalled and installed again: the video and voice call recordings NDial makes itself,
 voicemails NDial received, and the AI summaries of your transcripts. They are stored in this app's
 private storage under the same rules as the recordings, only NDial can read or delete them, and NDial
-deletes its copy here whenever you delete the item in NDial. Uninstalling this app removes them.
+deletes its copy here whenever you delete the item in NDial. When you uninstall this app, Android asks
+whether to keep its data (see "Deleting recordings" below).
 
 ## Transcription and translation
 
@@ -42,12 +43,19 @@ deletes its copy here whenever you delete the item in NDial. Uninstalling this a
 - **Transcripts are stored on your device only**, in this app's private storage, alongside the
   recordings and under the same rules: not uploaded, not backed up to any server of ours, not shared,
   not used to train anything. NDial can show them, read from this app the same way as recordings.
-- Delete a transcript in the app; uninstalling removes every transcript along with every recording.
+- Delete a transcript in the app to remove it. What happens to transcripts when you uninstall follows
+  the rule in "Deleting recordings" below.
 
 ## Deleting recordings
 
-Delete individual recordings inside the app. Uninstalling the app removes all of them, permanently
-and immediately — there is no copy anywhere else.
+Delete individual recordings inside the app.
+
+**When you uninstall the app, Android asks whether to keep its data.** If you choose to keep it, your
+recordings, transcripts and NDial's kept files stay on the phone in this app's private storage, where
+no other app can read them, and they are back as soon as you install NDial Recorder again (same app,
+same signing key). If you choose to delete the data, everything is removed permanently and
+immediately: there is no copy anywhere else, and nothing is uploaded or backed up. If you never
+reinstall the app, the kept data stays in private storage until you remove it from Android's settings.
 
 ## What leaves your device
 
